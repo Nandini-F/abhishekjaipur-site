@@ -24,6 +24,8 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - 2026-12-02 · Nandini · No company email for now (declined Google Workspace, Zoho and sales@ forwarding). Website enquiry email is her own Gmail, nandinif03@gmail.com, replacing abhishekfa@gmail.com sitewide. Only Nandini reads enquiries.
 - Open · Task #6 company mailbox (sales@abhishekjaipur.com with SPF, DKIM, DMARC) deferred; revisit if she wants a domain address.
 
+- 2026-12-02 · Nandini · Products may be described as handmade.
+
 ## Proof and memberships
 
 (none confirmed yet)
