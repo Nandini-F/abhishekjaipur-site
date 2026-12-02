@@ -1,0 +1,5 @@
+# Changelog — abhishekjaipur.com
+
+One line per shipped change, newest first.
+
+- 2026-12-02 · Setup · Site files moved out of the uploaded zip into their real folders (css/, js/, assets/). Byte-identical to the live site; no visible change.

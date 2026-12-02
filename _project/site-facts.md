@@ -1,0 +1,39 @@
+# Site facts — abhishekjaipur.com
+
+Every confirmed fact used on the site, with the date and where it came from. Ask Nandini only for what is not here.
+Never put passwords, private API keys or tokens in this file. This repo is public: anything written here can be read by anyone.
+
+## Setup and hosting
+
+- 2026-12-02 · observed in Vercel · Live site: Vercel team "Nandini" (slug `nandini-de6d`, id `team_s0PCBLlnZIdIed3PfAZmIiFW`), project `abhishekjaipur-site` (id `prj_vZKxxOYC8Rybz8QrSlbaD4EtfSDW`).
+- 2026-12-02 · Nandini · Vercel plan: Hobby. Hobby is for non-commercial use only; Pro upgrade flagged to her.
+- 2026-12-02 · observed in Vercel · Pre-Git production deployment (CLI upload, 17 Aug 2026): `dpl_GtMp3NxAKyyNZ9z7ZLLkLLBYNpLJ`. Rollback target if the first Git deploy goes wrong.
+- 2026-12-02 · observed in Vercel · Preview deployments are behind Vercel Authentication (log in to Vercel to view them).
+- 2026-12-02 · observed · Repo `Nandini-F/abhishekjaipur-site` is public. On Hobby, a private repo only deploys commits authored by the team owner.
+- 2026-12-02 · verified · Repo files match the live deployment byte for byte (88 files, SHA1 checked against Vercel's file list).
+
+## Domain and DNS
+
+- 2026-12-02 · observed in Vercel · `www.abhishekjaipur.com` is the production domain; `abhishekjaipur.com` redirects to it (308).
+- 2026-12-02 · observed in Vercel · DNS is managed in Vercel (nameservers `ns1.vercel-dns.com`, `ns2.vercel-dns.com`). Email records for task #6 go there.
+- Open · Nandini to confirm: www stays the primary domain (task #1).
+
+## Company
+
+(none confirmed yet)
+
+## Proof and memberships
+
+(none confirmed yet)
+
+## Capacity
+
+(none confirmed yet)
+
+## Terms
+
+(none confirmed yet)
+
+## Tech IDs (public identifiers only)
+
+(none yet)
