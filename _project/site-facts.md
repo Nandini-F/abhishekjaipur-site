@@ -16,7 +16,8 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 - 2026-12-02 · observed in Vercel · `www.abhishekjaipur.com` is the production domain; `abhishekjaipur.com` redirects to it (308).
 - 2026-12-02 · observed in Vercel · DNS is managed in Vercel (nameservers `ns1.vercel-dns.com`, `ns2.vercel-dns.com`). Email records for task #6 go there.
-- Open · Nandini to confirm: www stays the primary domain (task #1).
+- 2026-12-02 · Nandini · www stays the primary domain. Canonicals and og:url use `https://www.abhishekjaipur.com/...` (task #1).
+- 2026-12-02 · Nandini · Repo connected to the Vercel project; production branch `main`.
 
 ## Company
 
