@@ -83,10 +83,17 @@
       return true;
     }
 
+    function trackLead(method) {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", { method: method, product_range: fieldValue("category") || "not set" });
+      }
+    }
+
     var waBtn = document.getElementById("send-whatsapp");
     if (waBtn) {
       waBtn.addEventListener("click", function () {
         if (!validate()) return;
+        trackLead("whatsapp");
         var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(buildMessage());
         window.open(url, "_blank", "noopener");
       });
@@ -96,6 +103,7 @@
     if (emailBtn) {
       emailBtn.addEventListener("click", function () {
         if (!validate()) return;
+        trackLead("email");
         var subject = fieldValue("category") ? "Enquiry: " + fieldValue("category") : "Enquiry from abhishekjaipur.com";
         window.location.href = "mailto:" + EMAIL +
           "?subject=" + encodeURIComponent(subject) +
