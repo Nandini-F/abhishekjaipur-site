@@ -3,7 +3,7 @@
   "use strict";
 
   var WHATSAPP_NUMBER = "919828011301";
-  var EMAIL = "abhishekfa@gmail.com";
+  var EMAIL = "nandinif03@gmail.com";
 
   /* Mobile navigation */
   var toggle = document.querySelector(".nav-toggle");
