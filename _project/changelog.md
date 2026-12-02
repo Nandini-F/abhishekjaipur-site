@@ -2,6 +2,7 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-02 · Task #10 · Branded 404 page (noindex, root-relative paths) and security headers HSTS, nosniff, Referrer-Policy, X-Frame-Options (PR #6).
 - 2026-12-02 · Task #3 · robots.txt and sitemap.xml (5 pages) live; rebuild with `node scripts/build-sitemap.mjs` whenever a page is added (PR #5).
 - 2026-12-02 · Task #4 · GA4 (G-5W2TL92VDG) with Consent Mode and cookie banner (EEA/UK/CH opt-in), events generate_lead, click_whatsapp, click_email (+ file_download via enhanced measurement), new /privacy page, footer Privacy and Cookie settings links. Search Console verified by DNS TXT (PR #4).
 - 2026-12-02 · Task #2 · Internal links go to /, /products, /about, /contact (anchors kept); vercel.json adds "trailingSlash": false (PR #3).
