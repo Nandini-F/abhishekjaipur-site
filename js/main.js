@@ -49,66 +49,177 @@
     if (closeBtn) closeBtn.addEventListener("click", function () { lightbox.close(); });
   }
 
-  /* Enquiry form: opens WhatsApp or the visitor's email app with the message filled in */
+  /* Enquiry form: sends through Web3Forms, then shows /thank-you.
+     "Send on WhatsApp instead" opens WhatsApp with the same details. */
   var form = document.getElementById("enquiry-form");
   if (form) {
-    var errorEl = form.querySelector(".form-error");
+    var statusEl = document.getElementById("form-status");
+    var submitBtn = document.getElementById("send-form");
 
-    function fieldValue(name) {
-      var el = form.querySelector('[name="' + name + '"]');
-      return el ? el.value.trim() : "";
+    function el(name) { return form.querySelector('[name="' + name + '"]'); }
+    function val(name) { var f = el(name); return f ? f.value.trim() : ""; }
+    function products() {
+      return Array.prototype.map.call(
+        form.querySelectorAll('input[name="Products of interest"]:checked'),
+        function (c) { return c.value; }
+      ).join(", ");
+    }
+    function privateLabel() {
+      var r = form.querySelector('input[name="Private label"]:checked');
+      return r ? r.value : "";
     }
 
-    function buildMessage() {
-      var lines = [];
-      lines.push("Enquiry from abhishekjaipur.com");
-      lines.push("");
-      lines.push("Name: " + fieldValue("name"));
-      if (fieldValue("company")) lines.push("Company: " + fieldValue("company"));
-      if (fieldValue("email")) lines.push("Email: " + fieldValue("email"));
-      if (fieldValue("phone")) lines.push("Phone: " + fieldValue("phone"));
-      if (fieldValue("country")) lines.push("Country: " + fieldValue("country"));
-      if (fieldValue("category")) lines.push("Product range: " + fieldValue("category"));
-      lines.push("");
-      lines.push(fieldValue("message"));
-      return lines.join("\n");
+    /* Next 12 months for the delivery dropdown */
+    var monthSelect = document.getElementById("f-month");
+    if (monthSelect) {
+      var now = new Date();
+      for (var i = 1; i <= 12; i++) {
+        var d = new Date(now.getFullYear(), now.getMonth() + i, 1);
+        var o = document.createElement("option");
+        o.textContent = d.toLocaleString("en-GB", { month: "long", year: "numeric" });
+        monthSelect.insertBefore(o, monthSelect.lastElementChild);
+      }
     }
 
-    function validate() {
-      if (!fieldValue("name") || !fieldValue("message")) {
-        if (errorEl) errorEl.classList.add("show");
+    var checks = [
+      { id: "e-name", field: "Name", ok: function () { return val("Name") !== ""; } },
+      { id: "e-company", field: "Company", ok: function () { return val("Company") !== ""; } },
+      { id: "e-email", field: "email", ok: function () { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email")); } },
+      { id: "e-country", field: "Country", ok: function () { return val("Country") !== ""; } },
+      { id: "e-business", field: "Business type", ok: function () { return val("Business type") !== ""; } },
+      { id: "e-products", field: null, ok: function () { return products() !== ""; } },
+      { id: "e-message", field: "Message", ok: function () { return val("Message") !== ""; } }
+    ];
+
+    function showError(check, bad) {
+      var msg = document.getElementById(check.id);
+      if (msg) msg.hidden = !bad;
+      var f = check.field ? el(check.field) : null;
+      if (f) f.setAttribute("aria-invalid", bad ? "true" : "false");
+    }
+
+    function validateAll() {
+      var firstBad = null;
+      checks.forEach(function (c) {
+        var bad = !c.ok();
+        showError(c, bad);
+        if (bad && !firstBad) firstBad = c;
+      });
+      if (firstBad) {
+        var target = firstBad.field ? el(firstBad.field) : form.querySelector('input[name="Products of interest"]');
+        if (target) target.focus();
         return false;
       }
-      if (errorEl) errorEl.classList.remove("show");
       return true;
     }
 
+    /* Clear a field's error as soon as it is fixed */
+    form.addEventListener("input", function () {
+      checks.forEach(function (c) {
+        var msg = document.getElementById(c.id);
+        if (msg && !msg.hidden && c.ok()) showError(c, false);
+      });
+    });
+    form.addEventListener("change", function () {
+      checks.forEach(function (c) {
+        var msg = document.getElementById(c.id);
+        if (msg && !msg.hidden && c.ok()) showError(c, false);
+      });
+    });
+
+    function setStatus(text) {
+      if (!statusEl) return;
+      statusEl.textContent = text;
+      statusEl.hidden = !text;
+    }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      setStatus("");
+      if (!validateAll()) return;
+
+      var data = {
+        access_key: val("access_key"),
+        subject: "New enquiry: " + (val("Company") || val("Name")) + (val("Country") ? " (" + val("Country") + ")" : ""),
+        from_name: val("from_name"),
+        botcheck: el("botcheck") && el("botcheck").checked ? "on" : "",
+        "Name": val("Name"),
+        "Company": val("Company"),
+        "email": val("email"),
+        "Country": val("Country"),
+        "Business type": val("Business type"),
+        "Products of interest": products(),
+        "Message": val("Message"),
+        "Estimated first order": val("Estimated first order") || "Not given",
+        "Target delivery month": val("Target delivery month") || "Not given",
+        "Private label": privateLabel() || "Not given",
+        "Website and phone": val("Website and phone") || "Not given",
+        "Sent from page": location.href
+      };
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending…";
+
+      fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(data)
+      })
+        .then(function (res) { return res.json().then(function (json) { return { ok: res.ok, json: json }; }); })
+        .then(function (r) {
+          if (r.ok && r.json && r.json.success) {
+            try {
+              sessionStorage.setItem("ae-lead", JSON.stringify({ method: "form", product_range: products() }));
+            } catch (err) { /* storage blocked: the lead is still sent, only the analytics event is skipped */ }
+            window.location.href = "/thank-you";
+          } else {
+            throw new Error("not sent");
+          }
+        })
+        .catch(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send enquiry";
+          setStatus("Sorry, your enquiry did not go through. Please try again, or message us on WhatsApp (+91 98280 11301) or email " + EMAIL + ".");
+        });
+    });
+
     function trackLead(method) {
       if (typeof window.gtag === "function") {
-        window.gtag("event", "generate_lead", { method: method, product_range: fieldValue("category") || "not set" });
+        window.gtag("event", "generate_lead", { method: method, product_range: products() || "not set" });
       }
     }
 
     var waBtn = document.getElementById("send-whatsapp");
     if (waBtn) {
       waBtn.addEventListener("click", function () {
-        if (!validate()) return;
+        var nameCheck = checks[0], msgCheck = checks[6];
+        var nameBad = !nameCheck.ok(), msgBad = !msgCheck.ok();
+        showError(nameCheck, nameBad);
+        showError(msgCheck, msgBad);
+        if (nameBad || msgBad) { (nameBad ? el("Name") : el("Message")).focus(); return; }
+        var lines = ["Enquiry from abhishekjaipur.com", "", "Name: " + val("Name")];
+        [["Company", "Company"], ["email", "Email"], ["Country", "Country"], ["Business type", "Business type"]].forEach(function (p) {
+          if (val(p[0])) lines.push(p[1] + ": " + val(p[0]));
+        });
+        if (products()) lines.push("Products: " + products());
+        lines.push("", val("Message"));
         trackLead("whatsapp");
-        var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(buildMessage());
-        window.open(url, "_blank", "noopener");
+        window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
       });
     }
+  }
 
-    var emailBtn = document.getElementById("send-email");
-    if (emailBtn) {
-      emailBtn.addEventListener("click", function () {
-        if (!validate()) return;
-        trackLead("email");
-        var subject = fieldValue("category") ? "Enquiry: " + fieldValue("category") : "Enquiry from abhishekjaipur.com";
-        window.location.href = "mailto:" + EMAIL +
-          "?subject=" + encodeURIComponent(subject) +
-          "&body=" + encodeURIComponent(buildMessage());
-      });
-    }
+  /* Thank-you page: count the lead once, after analytics has loaded */
+  if (document.body.classList.contains("page-thank-you")) {
+    document.addEventListener("DOMContentLoaded", function () {
+      var lead = null;
+      try {
+        lead = JSON.parse(sessionStorage.getItem("ae-lead") || "null");
+        sessionStorage.removeItem("ae-lead");
+      } catch (err) { lead = null; }
+      if (lead && typeof window.gtag === "function") {
+        window.gtag("event", "generate_lead", { method: lead.method, product_range: lead.product_range || "not set" });
+      }
+    });
   }
 })();
