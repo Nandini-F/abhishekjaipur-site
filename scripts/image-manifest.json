@@ -1,0 +1,302 @@
+[
+ {
+  "src": "assets/hero-2200.jpg",
+  "slug": "kilim-upholstered-armchair-rug-pouf"
+ },
+ {
+  "src": "assets/products/upholstered-furniture.jpg",
+  "slug": "storage-trunks-upholstered-printed-kilim"
+ },
+ {
+  "src": "assets/products/cushion-covers.jpg",
+  "slug": "stack-handwoven-tufted-cushion-covers"
+ },
+ {
+  "src": "assets/products/rugs-and-durries.jpg",
+  "slug": "folded-printed-woven-rugs-durries"
+ },
+ {
+  "src": "assets/products/poufs.jpg",
+  "slug": "stacked-woven-poufs-natural-tones"
+ },
+ {
+  "src": "assets/products/bags.jpg",
+  "slug": "jute-bags-braided-round-mat"
+ },
+ {
+  "src": "assets/products/planters.jpg",
+  "slug": "set-three-woven-jute-planters"
+ },
+ {
+  "src": "assets/products/decorative-furniture.jpg",
+  "slug": "decorative-hangings-embroidered-motifs-bells"
+ },
+ {
+  "src": "assets/products/throws.jpg",
+  "slug": "throws-woven-patterns-hanging-row"
+ },
+ {
+  "src": "assets/products/scarves-and-sarongs.jpg",
+  "slug": "folded-block-printed-scarves-many"
+ },
+ {
+  "src": "assets/magazine/page-01.jpg",
+  "slug": "ae-lookbook-page-01"
+ },
+ {
+  "src": "assets/magazine/page-02.jpg",
+  "slug": "ae-lookbook-page-02"
+ },
+ {
+  "src": "assets/magazine/page-04.jpg",
+  "slug": "ae-lookbook-page-04"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/6609.jpg",
+  "slug": "multicolour-kilim-cushion-cover-cream-6609"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70254.jpg",
+  "slug": "tufted-diamond-cushion-cover-white-70254"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70249.jpg",
+  "slug": "multicolour-embroidered-cushion-cover-tassels-70249"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70248.jpg",
+  "slug": "blue-grey-embroidered-leaf-cushion-70248"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70252.jpg",
+  "slug": "pastel-star-pattern-cushion-cover-70252"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70255.jpg",
+  "slug": "white-tan-striped-cushion-cover-70255"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70257.jpg",
+  "slug": "natural-lumbar-cushion-cover-stitched-70257"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70300.jpg",
+  "slug": "natural-cushion-cover-embroidered-leaf-70300"
+ },
+ {
+  "src": "assets/gallery/cushion-covers/70522.jpg",
+  "slug": "green-palm-leaf-embroidered-lumbar-70522"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-1.jpg",
+  "slug": "multicolour-triangle-pattern-rug-wooden"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-2.jpg",
+  "slug": "chevron-rug-natural-rust-tones"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-3.jpg",
+  "slug": "pastel-geometric-kilim-rug"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-4.jpg",
+  "slug": "green-black-kilim-rug"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-5.jpg",
+  "slug": "black-natural-damask-pattern-rug"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-6.jpg",
+  "slug": "cream-rug-woven-diamond-motifs"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-7.jpg",
+  "slug": "round-braided-jute-rug-black"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/rug-8.jpg",
+  "slug": "cream-rug-floral-pattern"
+ },
+ {
+  "src": "assets/gallery/rugs-and-durries/js-2703.jpg",
+  "slug": "jute-black-herringbone-rug-js-2703"
+ },
+ {
+  "src": "assets/gallery/upholstered-furniture/aac-9003.jpg",
+  "slug": "armchair-upholstered-cream-kilim-fabric-aac-9003"
+ },
+ {
+  "src": "assets/gallery/upholstered-furniture/trunk.jpg",
+  "slug": "storage-trunks-upholstered-printed-kilim-2"
+ },
+ {
+  "src": "assets/gallery/upholstered-furniture/chair-2.jpg",
+  "slug": "upholstered-armchair-throw-cushion"
+ },
+ {
+  "src": "assets/gallery/bags/7194.jpg",
+  "slug": "jute-basket-bag-leather-handles-7194"
+ },
+ {
+  "src": "assets/gallery/bags/7238.jpg",
+  "slug": "printed-cotton-tote-bag-7238"
+ },
+ {
+  "src": "assets/gallery/bags/7356.jpg",
+  "slug": "blue-block-printed-bucket-bag-7356"
+ },
+ {
+  "src": "assets/gallery/bags/7707.jpg",
+  "slug": "natural-jute-tote-bag-7707"
+ },
+ {
+  "src": "assets/gallery/bags/bag-5.jpg",
+  "slug": "white-gold-striped-tote-bag"
+ },
+ {
+  "src": "assets/gallery/planters/7842.jpg",
+  "slug": "set-three-woven-jute-planters-7842"
+ },
+ {
+  "src": "assets/gallery/planters/7634.jpg",
+  "slug": "black-white-diamond-pattern-planter-7634"
+ },
+ {
+  "src": "assets/gallery/planters/7834.jpg",
+  "slug": "jute-planter-tassels-7834"
+ },
+ {
+  "src": "assets/gallery/planters/7843.jpg",
+  "slug": "chevron-pattern-woven-planter-7843"
+ },
+ {
+  "src": "assets/gallery/planters/7889.jpg",
+  "slug": "two-tone-jute-planter-handle-7889"
+ },
+ {
+  "src": "assets/gallery/planters/7963.jpg",
+  "slug": "patterned-woven-planter-table-7963"
+ },
+ {
+  "src": "assets/gallery/planters/7835.jpg",
+  "slug": "small-woven-planter-tassels-7835"
+ },
+ {
+  "src": "assets/gallery/throws/throw-1.jpg",
+  "slug": "stack-folded-pastel-throws"
+ },
+ {
+  "src": "assets/gallery/throws/throw-2.jpg",
+  "slug": "folded-throws-table-flowers"
+ },
+ {
+  "src": "assets/gallery/throws/throw-3.jpg",
+  "slug": "mustard-throw-draped-grey-patterned"
+ },
+ {
+  "src": "assets/gallery/throws/throw-4.jpg",
+  "slug": "yellow-diamond-weave-throw-cushions"
+ },
+ {
+  "src": "assets/gallery/throws/throw-5.jpg",
+  "slug": "rust-throw-fringe-cream-armchair"
+ },
+ {
+  "src": "assets/gallery/throws/throw-6.jpg",
+  "slug": "mustard-throw-daybed-pouf"
+ },
+ {
+  "src": "assets/gallery/throws/throw-7.jpg",
+  "slug": "white-throw-draped-over-tufted"
+ },
+ {
+  "src": "assets/gallery/throws/throw-8.jpg",
+  "slug": "folded-throws-stacked-carved-bench"
+ },
+ {
+  "src": "assets/gallery/throws/throw-9.jpg",
+  "slug": "pastel-throws-stacked-armchair"
+ },
+ {
+  "src": "assets/magazine/page-03.jpg",
+  "slug": "ae-lookbook-page-03"
+ },
+ {
+  "src": "assets/magazine/page-05.jpg",
+  "slug": "ae-lookbook-page-05"
+ },
+ {
+  "src": "assets/magazine/page-06.jpg",
+  "slug": "ae-lookbook-page-06"
+ },
+ {
+  "src": "assets/magazine/page-07.jpg",
+  "slug": "ae-lookbook-page-07"
+ },
+ {
+  "src": "assets/magazine/page-08.jpg",
+  "slug": "ae-lookbook-page-08"
+ },
+ {
+  "src": "assets/magazine/page-09.jpg",
+  "slug": "ae-lookbook-page-09"
+ },
+ {
+  "src": "assets/magazine/page-10.jpg",
+  "slug": "ae-lookbook-page-10"
+ },
+ {
+  "src": "assets/magazine/page-11.jpg",
+  "slug": "ae-lookbook-page-11"
+ },
+ {
+  "src": "assets/magazine/page-12.jpg",
+  "slug": "ae-lookbook-page-12"
+ },
+ {
+  "src": "assets/magazine/page-13.jpg",
+  "slug": "ae-lookbook-page-13"
+ },
+ {
+  "src": "assets/magazine/page-14.jpg",
+  "slug": "ae-lookbook-page-14"
+ },
+ {
+  "src": "assets/magazine/page-15.jpg",
+  "slug": "ae-lookbook-page-15"
+ },
+ {
+  "src": "assets/magazine/page-16.jpg",
+  "slug": "ae-lookbook-page-16"
+ },
+ {
+  "src": "assets/magazine/page-17.jpg",
+  "slug": "ae-lookbook-page-17"
+ },
+ {
+  "src": "assets/showroom/showroom-1.jpg",
+  "slug": "daybed-styled-kilim-cushions-showroom"
+ },
+ {
+  "src": "assets/showroom/showroom-2.jpg",
+  "slug": "rug-display-racks-round-braided"
+ },
+ {
+  "src": "assets/showroom/showroom-3.jpg",
+  "slug": "table-white-cushions-rug-showroom"
+ },
+ {
+  "src": "assets/showroom/showroom-4.jpg",
+  "slug": "sample-racks-showroom-floor"
+ },
+ {
+  "src": "assets/showroom/showroom-5.jpg",
+  "slug": "wall-fabric-samples-showroom"
+ },
+ {
+  "src": "assets/showroom/showroom-6.jpg",
+  "slug": "showroom-floor-displays-samples"
+ }
+]

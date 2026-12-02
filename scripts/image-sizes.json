@@ -1,0 +1,716 @@
+{
+ "kilim-upholstered-armchair-rug-pouf": {
+  "src": "assets/hero-2200.jpg",
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "fallback": 1080,
+  "width": 1600,
+  "height": 954
+ },
+ "storage-trunks-upholstered-printed-kilim": {
+  "src": "assets/products/upholstered-furniture.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 689
+ },
+ "stack-handwoven-tufted-cushion-covers": {
+  "src": "assets/products/cushion-covers.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "folded-printed-woven-rugs-durries": {
+  "src": "assets/products/rugs-and-durries.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 809
+ },
+ "stacked-woven-poufs-natural-tones": {
+  "src": "assets/products/poufs.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "jute-bags-braided-round-mat": {
+  "src": "assets/products/bags.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 809
+ },
+ "set-three-woven-jute-planters": {
+  "src": "assets/products/planters.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 546
+ },
+ "decorative-hangings-embroidered-motifs-bells": {
+  "src": "assets/products/decorative-furniture.jpg",
+  "widths": [
+   320
+  ],
+  "fallback": 320,
+  "width": 320,
+  "height": 500
+ },
+ "throws-woven-patterns-hanging-row": {
+  "src": "assets/products/throws.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1175
+ },
+ "folded-block-printed-scarves-many": {
+  "src": "assets/products/scarves-and-sarongs.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "ae-lookbook-page-01": {
+  "src": "assets/magazine/page-01.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-02": {
+  "src": "assets/magazine/page-02.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-04": {
+  "src": "assets/magazine/page-04.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "multicolour-kilim-cushion-cover-cream-6609": {
+  "src": "assets/gallery/cushion-covers/6609.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1071
+ },
+ "tufted-diamond-cushion-cover-white-70254": {
+  "src": "assets/gallery/cushion-covers/70254.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 594
+ },
+ "multicolour-embroidered-cushion-cover-tassels-70249": {
+  "src": "assets/gallery/cushion-covers/70249.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 609
+ },
+ "blue-grey-embroidered-leaf-cushion-70248": {
+  "src": "assets/gallery/cushion-covers/70248.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 695
+ },
+ "pastel-star-pattern-cushion-cover-70252": {
+  "src": "assets/gallery/cushion-covers/70252.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1000
+ },
+ "white-tan-striped-cushion-cover-70255": {
+  "src": "assets/gallery/cushion-covers/70255.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 701
+ },
+ "natural-lumbar-cushion-cover-stitched-70257": {
+  "src": "assets/gallery/cushion-covers/70257.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 752
+ },
+ "natural-cushion-cover-embroidered-leaf-70300": {
+  "src": "assets/gallery/cushion-covers/70300.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 644
+ },
+ "green-palm-leaf-embroidered-lumbar-70522": {
+  "src": "assets/gallery/cushion-covers/70522.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 690
+ },
+ "multicolour-triangle-pattern-rug-wooden": {
+  "src": "assets/gallery/rugs-and-durries/rug-1.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1109
+ },
+ "chevron-rug-natural-rust-tones": {
+  "src": "assets/gallery/rugs-and-durries/rug-2.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 746
+ },
+ "pastel-geometric-kilim-rug": {
+  "src": "assets/gallery/rugs-and-durries/rug-3.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 659
+ },
+ "green-black-kilim-rug": {
+  "src": "assets/gallery/rugs-and-durries/rug-4.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 853
+ },
+ "black-natural-damask-pattern-rug": {
+  "src": "assets/gallery/rugs-and-durries/rug-5.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 853
+ },
+ "cream-rug-woven-diamond-motifs": {
+  "src": "assets/gallery/rugs-and-durries/rug-6.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "round-braided-jute-rug-black": {
+  "src": "assets/gallery/rugs-and-durries/rug-7.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1022
+ },
+ "cream-rug-floral-pattern": {
+  "src": "assets/gallery/rugs-and-durries/rug-8.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "jute-black-herringbone-rug-js-2703": {
+  "src": "assets/gallery/rugs-and-durries/js-2703.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 757
+ },
+ "armchair-upholstered-cream-kilim-fabric-aac-9003": {
+  "src": "assets/gallery/upholstered-furniture/aac-9003.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1173
+ },
+ "storage-trunks-upholstered-printed-kilim-2": {
+  "src": "assets/gallery/upholstered-furniture/trunk.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 689
+ },
+ "upholstered-armchair-throw-cushion": {
+  "src": "assets/gallery/upholstered-furniture/chair-2.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 1138
+ },
+ "jute-basket-bag-leather-handles-7194": {
+  "src": "assets/gallery/bags/7194.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 802
+ },
+ "printed-cotton-tote-bag-7238": {
+  "src": "assets/gallery/bags/7238.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1180
+ },
+ "blue-block-printed-bucket-bag-7356": {
+  "src": "assets/gallery/bags/7356.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 861
+ },
+ "natural-jute-tote-bag-7707": {
+  "src": "assets/gallery/bags/7707.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 960
+ },
+ "white-gold-striped-tote-bag": {
+  "src": "assets/gallery/bags/bag-5.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 960
+ },
+ "set-three-woven-jute-planters-7842": {
+  "src": "assets/gallery/planters/7842.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 546
+ },
+ "black-white-diamond-pattern-planter-7634": {
+  "src": "assets/gallery/planters/7634.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 712
+ },
+ "jute-planter-tassels-7834": {
+  "src": "assets/gallery/planters/7834.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 1061
+ },
+ "chevron-pattern-woven-planter-7843": {
+  "src": "assets/gallery/planters/7843.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 960
+ },
+ "two-tone-jute-planter-handle-7889": {
+  "src": "assets/gallery/planters/7889.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 985
+ },
+ "patterned-woven-planter-table-7963": {
+  "src": "assets/gallery/planters/7963.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 663
+ },
+ "small-woven-planter-tassels-7835": {
+  "src": "assets/gallery/planters/7835.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 955
+ },
+ "stack-folded-pastel-throws": {
+  "src": "assets/gallery/throws/throw-1.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 960
+ },
+ "folded-throws-table-flowers": {
+  "src": "assets/gallery/throws/throw-2.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "mustard-throw-draped-grey-patterned": {
+  "src": "assets/gallery/throws/throw-3.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "yellow-diamond-weave-throw-cushions": {
+  "src": "assets/gallery/throws/throw-4.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "rust-throw-fringe-cream-armchair": {
+  "src": "assets/gallery/throws/throw-5.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "mustard-throw-daybed-pouf": {
+  "src": "assets/gallery/throws/throw-6.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "white-throw-draped-over-tufted": {
+  "src": "assets/gallery/throws/throw-7.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 960
+ },
+ "folded-throws-stacked-carved-bench": {
+  "src": "assets/gallery/throws/throw-8.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 720
+ },
+ "pastel-throws-stacked-armchair": {
+  "src": "assets/gallery/throws/throw-9.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 960
+ },
+ "ae-lookbook-page-03": {
+  "src": "assets/magazine/page-03.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-05": {
+  "src": "assets/magazine/page-05.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-06": {
+  "src": "assets/magazine/page-06.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-07": {
+  "src": "assets/magazine/page-07.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-08": {
+  "src": "assets/magazine/page-08.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-09": {
+  "src": "assets/magazine/page-09.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-10": {
+  "src": "assets/magazine/page-10.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-11": {
+  "src": "assets/magazine/page-11.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-12": {
+  "src": "assets/magazine/page-12.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-13": {
+  "src": "assets/magazine/page-13.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-14": {
+  "src": "assets/magazine/page-14.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-15": {
+  "src": "assets/magazine/page-15.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-16": {
+  "src": "assets/magazine/page-16.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "ae-lookbook-page-17": {
+  "src": "assets/magazine/page-17.jpg",
+  "widths": [
+   640
+  ],
+  "fallback": 640,
+  "width": 640,
+  "height": 905
+ },
+ "daybed-styled-kilim-cushions-showroom": {
+  "src": "assets/showroom/showroom-1.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "rug-display-racks-round-braided": {
+  "src": "assets/showroom/showroom-2.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "table-white-cushions-rug-showroom": {
+  "src": "assets/showroom/showroom-3.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "sample-racks-showroom-floor": {
+  "src": "assets/showroom/showroom-4.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "wall-fabric-samples-showroom": {
+  "src": "assets/showroom/showroom-5.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ },
+ "showroom-floor-displays-samples": {
+  "src": "assets/showroom/showroom-6.jpg",
+  "widths": [
+   640,
+   1080
+  ],
+  "fallback": 1080,
+  "width": 1080,
+  "height": 810
+ }
+}

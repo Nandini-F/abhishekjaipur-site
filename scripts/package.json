@@ -1,0 +1,9 @@
+{
+  "name": "abhishekjaipur-site-scripts",
+  "private": true,
+  "description": "Build-time tools for the site (not deployed). Run: npm install, then node images.mjs",
+  "type": "module",
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}
