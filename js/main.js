@@ -81,6 +81,19 @@
       }
     }
 
+    /* Pre-fill from category pages: /contact?range=Cushion%20Covers&design=6609%20... */
+    var params = new URLSearchParams(window.location.search);
+    var range = params.get("range");
+    var design = params.get("design");
+    if (range) {
+      Array.prototype.forEach.call(form.querySelectorAll('input[name="Products of interest"]'), function (c) {
+        if (c.value === range) c.checked = true;
+      });
+    }
+    if (design && el("Message") && el("Message").value.trim() === "") {
+      el("Message").value = "I would like a quote for: " + design.slice(0, 120) + "\nQuantity: \nSize: \n";
+    }
+
     var checks = [
       { id: "e-name", field: "Name", ok: function () { return val("Name") !== ""; } },
       { id: "e-company", field: "Company", ok: function () { return val("Company") !== ""; } },
