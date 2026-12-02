@@ -38,6 +38,8 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 ## Tech IDs (public identifiers only)
 
+- 2026-12-02 · Nandini · Enquiry form: Web3Forms free plan (250 submissions/month; no file uploads or auto-reply). Access key `d9ed5f94-240e-4d27-bb0a-c2caf9eb73ea`, delivers to nandinif03@gmail.com.
+- 2026-12-02 · Nandini · Reply-time promise on the site: within one working day (India time, Monday to Saturday).
 - 2026-12-02 · Nandini · Analytics: Google Analytics 4, with a cookie consent banner (task #4).
 - 2026-12-02 · Nandini · Google Search Console: Domain property `abhishekjaipur.com`, DNS TXT verification `google-site-verification=xz4qkPNPawTx5NWHOCWmjXiHqrFPxj8LUsJ7eLDDl6Q`.
 - 2026-12-02 · Nandini approved · TXT record moved to the root (abhishekjaipur.com) in Vercel DNS; Nandini clicked Verify in Search Console.

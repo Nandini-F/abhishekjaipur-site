@@ -82,57 +82,375 @@
         </div>
 
         <div class="reveal">
-          <form class="form-card" id="enquiry-form" novalidate>
+          <form class="form-card" id="enquiry-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="d9ed5f94-240e-4d27-bb0a-c2caf9eb73ea">
+            <input type="hidden" name="subject" value="New enquiry from abhishekjaipur.com">
+            <input type="hidden" name="from_name" value="abhishekjaipur.com enquiry form">
+            <input type="hidden" name="redirect" value="https://www.abhishekjaipur.com/thank-you">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
             <p class="facts-line">MOQ USD 5,000 total invoice value · Samples 15 to 30 days · Production 60 to 90 days</p>
-            <div class="field">
-              <label for="f-name">Name</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-name">Name</label>
+                <input id="f-name" name="Name" type="text" autocomplete="name" required aria-describedby="e-name">
+                <p class="field-error" id="e-name" hidden>Please add your name.</p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company</label>
+                <input id="f-company" name="Company" type="text" autocomplete="organization" required aria-describedby="e-company">
+                <p class="field-error" id="e-company" hidden>Please add your company name.</p>
+              </div>
             </div>
-            <div class="field">
-              <label for="f-company">Company</label>
-              <input id="f-company" name="company" type="text" autocomplete="organization">
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-email">Work email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+                <p class="field-error" id="e-email" hidden>Please add an email address we can reply to.</p>
+              </div>
+              <div class="field">
+                <label for="f-country">Country</label>
+                <select id="f-country" name="Country" autocomplete="country-name" required aria-describedby="e-country">
+                  <option value="">Select your country</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>Canada</option>
+                  <option>France</option>
+                  <option>Spain</option>
+                  <option>Netherlands</option>
+                  <option>Germany</option>
+                  <option>Greece</option>
+                  <option>Chile</option>
+                  <option>Peru</option>
+                  <option>New Zealand</option>
+                  <option>Australia</option>
+                  <option disabled>──────────</option>
+                  <option>Afghanistan</option>
+                  <option>Albania</option>
+                  <option>Algeria</option>
+                  <option>American Samoa</option>
+                  <option>Andorra</option>
+                  <option>Angola</option>
+                  <option>Anguilla</option>
+                  <option>Antarctica</option>
+                  <option>Antigua and Barbuda</option>
+                  <option>Argentina</option>
+                  <option>Armenia</option>
+                  <option>Aruba</option>
+                  <option>Austria</option>
+                  <option>Azerbaijan</option>
+                  <option>Bahamas</option>
+                  <option>Bahrain</option>
+                  <option>Bangladesh</option>
+                  <option>Barbados</option>
+                  <option>Belarus</option>
+                  <option>Belgium</option>
+                  <option>Belize</option>
+                  <option>Benin</option>
+                  <option>Bermuda</option>
+                  <option>Bhutan</option>
+                  <option>Bolivia</option>
+                  <option>Bonaire, Sint Eustatius and Saba</option>
+                  <option>Bosnia and Herzegovina</option>
+                  <option>Botswana</option>
+                  <option>Bouvet Island</option>
+                  <option>Brazil</option>
+                  <option>British Indian Ocean Territory</option>
+                  <option>Brunei Darussalam</option>
+                  <option>Bulgaria</option>
+                  <option>Burkina Faso</option>
+                  <option>Burundi</option>
+                  <option>Cabo Verde</option>
+                  <option>Cambodia</option>
+                  <option>Cameroon</option>
+                  <option>Cayman Islands</option>
+                  <option>Central African Republic</option>
+                  <option>Chad</option>
+                  <option>China</option>
+                  <option>Christmas Island</option>
+                  <option>Cocos (Keeling) Islands</option>
+                  <option>Colombia</option>
+                  <option>Comoros</option>
+                  <option>Congo</option>
+                  <option>Congo (DRC)</option>
+                  <option>Cook Islands</option>
+                  <option>Costa Rica</option>
+                  <option>Croatia</option>
+                  <option>Cuba</option>
+                  <option>Curaçao</option>
+                  <option>Cyprus</option>
+                  <option>Czechia</option>
+                  <option>Côte d&#x27;Ivoire</option>
+                  <option>Denmark</option>
+                  <option>Djibouti</option>
+                  <option>Dominica</option>
+                  <option>Dominican Republic</option>
+                  <option>Ecuador</option>
+                  <option>Egypt</option>
+                  <option>El Salvador</option>
+                  <option>Equatorial Guinea</option>
+                  <option>Eritrea</option>
+                  <option>Estonia</option>
+                  <option>Eswatini</option>
+                  <option>Ethiopia</option>
+                  <option>Falkland Islands (Malvinas)</option>
+                  <option>Faroe Islands</option>
+                  <option>Fiji</option>
+                  <option>Finland</option>
+                  <option>French Guiana</option>
+                  <option>French Polynesia</option>
+                  <option>French Southern Territories</option>
+                  <option>Gabon</option>
+                  <option>Gambia</option>
+                  <option>Georgia</option>
+                  <option>Ghana</option>
+                  <option>Gibraltar</option>
+                  <option>Greenland</option>
+                  <option>Grenada</option>
+                  <option>Guadeloupe</option>
+                  <option>Guam</option>
+                  <option>Guatemala</option>
+                  <option>Guernsey</option>
+                  <option>Guinea</option>
+                  <option>Guinea-Bissau</option>
+                  <option>Guyana</option>
+                  <option>Haiti</option>
+                  <option>Heard Island and McDonald Islands</option>
+                  <option>Holy See (Vatican City State)</option>
+                  <option>Honduras</option>
+                  <option>Hong Kong</option>
+                  <option>Hungary</option>
+                  <option>Iceland</option>
+                  <option>India</option>
+                  <option>Indonesia</option>
+                  <option>Iran</option>
+                  <option>Iraq</option>
+                  <option>Ireland</option>
+                  <option>Isle of Man</option>
+                  <option>Israel</option>
+                  <option>Italy</option>
+                  <option>Jamaica</option>
+                  <option>Japan</option>
+                  <option>Jersey</option>
+                  <option>Jordan</option>
+                  <option>Kazakhstan</option>
+                  <option>Kenya</option>
+                  <option>Kiribati</option>
+                  <option>Kuwait</option>
+                  <option>Kyrgyzstan</option>
+                  <option>Laos</option>
+                  <option>Latvia</option>
+                  <option>Lebanon</option>
+                  <option>Lesotho</option>
+                  <option>Liberia</option>
+                  <option>Libya</option>
+                  <option>Liechtenstein</option>
+                  <option>Lithuania</option>
+                  <option>Luxembourg</option>
+                  <option>Macao</option>
+                  <option>Madagascar</option>
+                  <option>Malawi</option>
+                  <option>Malaysia</option>
+                  <option>Maldives</option>
+                  <option>Mali</option>
+                  <option>Malta</option>
+                  <option>Marshall Islands</option>
+                  <option>Martinique</option>
+                  <option>Mauritania</option>
+                  <option>Mauritius</option>
+                  <option>Mayotte</option>
+                  <option>Mexico</option>
+                  <option>Micronesia</option>
+                  <option>Moldova</option>
+                  <option>Monaco</option>
+                  <option>Mongolia</option>
+                  <option>Montenegro</option>
+                  <option>Montserrat</option>
+                  <option>Morocco</option>
+                  <option>Mozambique</option>
+                  <option>Myanmar</option>
+                  <option>Namibia</option>
+                  <option>Nauru</option>
+                  <option>Nepal</option>
+                  <option>New Caledonia</option>
+                  <option>Nicaragua</option>
+                  <option>Niger</option>
+                  <option>Nigeria</option>
+                  <option>Niue</option>
+                  <option>Norfolk Island</option>
+                  <option>North Korea</option>
+                  <option>North Macedonia</option>
+                  <option>Northern Mariana Islands</option>
+                  <option>Norway</option>
+                  <option>Oman</option>
+                  <option>Pakistan</option>
+                  <option>Palau</option>
+                  <option>Palestine</option>
+                  <option>Panama</option>
+                  <option>Papua New Guinea</option>
+                  <option>Paraguay</option>
+                  <option>Philippines</option>
+                  <option>Pitcairn</option>
+                  <option>Poland</option>
+                  <option>Portugal</option>
+                  <option>Puerto Rico</option>
+                  <option>Qatar</option>
+                  <option>Romania</option>
+                  <option>Russia</option>
+                  <option>Rwanda</option>
+                  <option>Réunion</option>
+                  <option>Saint Barthélemy</option>
+                  <option>Saint Helena, Ascension and Tristan da Cunha</option>
+                  <option>Saint Kitts and Nevis</option>
+                  <option>Saint Lucia</option>
+                  <option>Saint Martin (French part)</option>
+                  <option>Saint Pierre and Miquelon</option>
+                  <option>Saint Vincent and the Grenadines</option>
+                  <option>Samoa</option>
+                  <option>San Marino</option>
+                  <option>Sao Tome and Principe</option>
+                  <option>Saudi Arabia</option>
+                  <option>Senegal</option>
+                  <option>Serbia</option>
+                  <option>Seychelles</option>
+                  <option>Sierra Leone</option>
+                  <option>Singapore</option>
+                  <option>Sint Maarten (Dutch part)</option>
+                  <option>Slovakia</option>
+                  <option>Slovenia</option>
+                  <option>Solomon Islands</option>
+                  <option>Somalia</option>
+                  <option>South Africa</option>
+                  <option>South Georgia and the South Sandwich Islands</option>
+                  <option>South Korea</option>
+                  <option>South Sudan</option>
+                  <option>Sri Lanka</option>
+                  <option>Sudan</option>
+                  <option>Suriname</option>
+                  <option>Svalbard and Jan Mayen</option>
+                  <option>Sweden</option>
+                  <option>Switzerland</option>
+                  <option>Syria</option>
+                  <option>Taiwan</option>
+                  <option>Tajikistan</option>
+                  <option>Tanzania</option>
+                  <option>Thailand</option>
+                  <option>Timor-Leste</option>
+                  <option>Togo</option>
+                  <option>Tokelau</option>
+                  <option>Tonga</option>
+                  <option>Trinidad and Tobago</option>
+                  <option>Tunisia</option>
+                  <option>Turkey</option>
+                  <option>Turkmenistan</option>
+                  <option>Turks and Caicos Islands</option>
+                  <option>Tuvalu</option>
+                  <option>Uganda</option>
+                  <option>Ukraine</option>
+                  <option>United Arab Emirates</option>
+                  <option>United States Minor Outlying Islands</option>
+                  <option>Uruguay</option>
+                  <option>Uzbekistan</option>
+                  <option>Vanuatu</option>
+                  <option>Venezuela</option>
+                  <option>Vietnam</option>
+                  <option>Virgin Islands, British</option>
+                  <option>Virgin Islands, U.S.</option>
+                  <option>Wallis and Futuna</option>
+                  <option>Western Sahara</option>
+                  <option>Yemen</option>
+                  <option>Zambia</option>
+                  <option>Zimbabwe</option>
+                  <option>Åland Islands</option>
+                </select>
+                <p class="field-error" id="e-country" hidden>Please choose your country.</p>
+              </div>
             </div>
+
             <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email">
-            </div>
-            <div class="field">
-              <label for="f-phone">Phone</label>
-              <input id="f-phone" name="phone" type="tel" autocomplete="tel">
-            </div>
-            <div class="field">
-              <label for="f-country">Country</label>
-              <input id="f-country" name="country" type="text" autocomplete="country-name">
-            </div>
-            <div class="field">
-              <label for="f-category">Product range</label>
-              <select id="f-category" name="category">
-                <option value="">Select a range</option>
-                <option>Cushion Covers</option>
-                <option>Rugs &amp; Durries</option>
-                <option>Poufs</option>
-                <option>Upholstered Furniture</option>
-                <option>Bags</option>
-                <option>Planters</option>
-                <option>Decorative Furniture</option>
-                <option>Throws</option>
-                <option>Scarves &amp; Sarongs</option>
-                <option>Other / multiple ranges</option>
+              <label for="f-business">Business type</label>
+              <select id="f-business" name="Business type" required aria-describedby="e-business">
+                <option value="">Select one</option>
+                  <option>Boutique or retailer</option>
+                  <option>Wholesaler or distributor</option>
+                  <option>Importer or sourcing agent</option>
+                  <option>Brand or private label</option>
+                  <option>E-commerce</option>
+                  <option>Interior designer or hospitality</option>
+                  <option>Other</option>
               </select>
+              <p class="field-error" id="e-business" hidden>Please choose your business type.</p>
             </div>
+
+            <fieldset class="field" aria-describedby="e-products">
+              <legend>Products of interest</legend>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox" name="Products of interest" value="Cushion Covers"> Cushion Covers</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Rugs &amp; Durries"> Rugs &amp; Durries</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Poufs"> Poufs</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Upholstered Furniture"> Upholstered Furniture</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Bags"> Bags</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Planters"> Planters</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Decorative Furniture"> Decorative Furniture</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Throws"> Throws</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Scarves &amp; Sarongs"> Scarves &amp; Sarongs</label>
+                <label class="check"><input type="checkbox" name="Products of interest" value="Other"> Other</label>
+              </div>
+              <p class="field-error" id="e-products" hidden>Please tick at least one range.</p>
+            </fieldset>
+
             <div class="field">
-              <label for="f-message">Message</label>
-              <textarea id="f-message" name="message" required></textarea>
+              <label for="f-message">Your requirement</label>
+              <textarea id="f-message" name="Message" required aria-describedby="e-message" placeholder="Products, quantities, sizes, colours, target price or anything else we should know"></textarea>
+              <p class="field-error" id="e-message" hidden>Please tell us what you are looking for.</p>
             </div>
+
+            <details class="optional">
+              <summary>Add order details (optional)</summary>
+              <div class="field-row">
+                <div class="field">
+                  <label for="f-order">Estimated first order</label>
+                  <select id="f-order" name="Estimated first order">
+                    <option value="">Select a range</option>
+                    <option>Under USD 5,000</option>
+                    <option>USD 5,000–15,000</option>
+                    <option>USD 15,000–50,000</option>
+                    <option>Over USD 50,000</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-month">Target delivery month</label>
+                  <select id="f-month" name="Target delivery month">
+                    <option value="">Select a month</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+              <fieldset class="field">
+                <legend>Private label needed?</legend>
+                <div class="radio-row">
+                  <label class="check"><input type="radio" name="Private label" value="Yes"> Yes</label>
+                  <label class="check"><input type="radio" name="Private label" value="No"> No</label>
+                  <label class="check"><input type="radio" name="Private label" value="Not sure"> Not sure</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="f-web">Website and phone or WhatsApp</label>
+                <input id="f-web" name="Website and phone" type="text" autocomplete="off">
+              </div>
+              <p class="form-note">Have a design or tech pack? Send it on WhatsApp, or attach it when you reply to our email.</p>
+            </details>
+
             <div class="form-actions">
-              <button type="button" class="btn" id="send-whatsapp">
+              <button type="submit" class="btn" id="send-form">Send enquiry</button>
+              <button type="button" class="btn btn-ghost" id="send-whatsapp">
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                Send on WhatsApp
+                Send on WhatsApp instead
               </button>
-              <button type="button" class="btn btn-ghost" id="send-email">Send by email</button>
             </div>
-            <p class="form-error" role="alert">Please add your name and a message.</p>
-            <p class="form-note">Your message opens in WhatsApp or your email app with everything filled in. Nothing is stored on this website.</p>
+            <p class="form-status" id="form-status" role="alert" hidden></p>
+            <p class="form-note">We reply within one working day (India time, Monday to Saturday). Your enquiry is emailed to us through Web3Forms; see our <a href="/privacy">privacy notice</a>.</p>
           </form>
         </div>
       </div>
