@@ -2,6 +2,7 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-02 · Task #7 · New titles, meta descriptions and og tags for Home, Products, About, Contact; removed "Sedex certification" and "leading" (PR #9).
 - 2026-12-02 · Task #5 · Enquiry form sends via Web3Forms (free) to nandinif03@gmail.com; Part 5 fields, inline validation, honeypot, WhatsApp fallback; /thank-you with generate_lead; privacy notice updated (PR #8).
 - 2026-12-02 · Task #6 (part) · Enquiry email changed to nandinif03@gmail.com sitewide (Home, About, Contact, Privacy, form email button). Company mailbox deferred (PR #7).
 - 2026-12-02 · Task #10 · Branded 404 page (noindex, root-relative paths) and security headers HSTS, nosniff, Referrer-Policy, X-Frame-Options (PR #6).
