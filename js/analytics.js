@@ -5,7 +5,7 @@
 (function () {
   "use strict";
 
-  var GA_ID = "__GA_MEASUREMENT_ID__";
+  var GA_ID = "G-5W2TL92VDG";
   var STORE_KEY = "ae-cookie-choice";
   var OPT_IN_REGIONS = [
     "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE",
