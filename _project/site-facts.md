@@ -37,4 +37,6 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 ## Tech IDs (public identifiers only)
 
-(none yet)
+- 2026-12-02 · Nandini · Analytics: Google Analytics 4, with a cookie consent banner (task #4).
+- 2026-12-02 · Nandini · Google Search Console: Domain property `abhishekjaipur.com`, DNS TXT verification `google-site-verification=xz4qkPNPawTx5NWHOCWmjXiHqrFPxj8LUsJ7eLDDl6Q`.
+- 2026-12-02 · observed in Vercel DNS · That TXT record was added with name `google` (google.abhishekjaipur.com); a Domain property needs it on the root (name blank).
