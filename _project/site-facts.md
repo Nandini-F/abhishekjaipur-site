@@ -42,4 +42,5 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - 2026-12-02 · Nandini approved · TXT record moved to the root (abhishekjaipur.com) in Vercel DNS; Nandini clicked Verify in Search Console.
 - 2026-12-02 · Nandini · GA4 Measurement ID `G-5W2TL92VDG`. Enhanced measurement on (catalogue PDF downloads count as file_download).
 - 2026-12-02 · Nandini · Banner mode: EEA, UK and Switzerland opt-in (analytics only after Accept); elsewhere on unless Decline.
+- 2026-12-02 · Nandini · Sitemap submitted in Search Console as https://www.abhishekjaipur.com/sitemap.xml (Domain properties need the full URL).
 - 2026-12-02 · Claude · /privacy states GA4 keeps visit-level data for 2 months (GA4 default). Update the page if this setting changes.
