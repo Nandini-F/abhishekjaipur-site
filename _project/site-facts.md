@@ -7,6 +7,7 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 - 2026-12-02 · observed in Vercel · Live site: Vercel team "Nandini" (slug `nandini-de6d`, id `team_s0PCBLlnZIdIed3PfAZmIiFW`), project `abhishekjaipur-site` (id `prj_vZKxxOYC8Rybz8QrSlbaD4EtfSDW`).
 - 2026-12-02 · Nandini · Vercel plan: Hobby. Hobby is for non-commercial use only; Pro upgrade flagged to her.
+- 2026-12-02 · Nandini · Declined the Pro upgrade for now.
 - 2026-12-02 · observed in Vercel · Pre-Git production deployment (CLI upload, 17 Aug 2026): `dpl_GtMp3NxAKyyNZ9z7ZLLkLLBYNpLJ`. Rollback target if the first Git deploy goes wrong.
 - 2026-12-02 · observed in Vercel · Preview deployments are behind Vercel Authentication (log in to Vercel to view them).
 - 2026-12-02 · observed · Repo `Nandini-F/abhishekjaipur-site` is public. On Hobby, a private repo only deploys commits authored by the team owner.
@@ -28,7 +29,9 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 ## Proof and memberships
 
-(none confirmed yet)
+- 2026-12-02 · Nandini · Sedex member, ZC418640777. No SMETA audit given ("I have SEDEX only"); write "Sedex member", never "certified" or "certification".
+- 2026-12-02 · Nandini · Member of EPCH and CEPC (logos supplied, in assets/memberships/).
+- 2026-12-02 · Nandini · Exhibits regularly at IHGF Delhi Fair (logo supplied). Specific editions not given.
 
 ## Capacity
 
