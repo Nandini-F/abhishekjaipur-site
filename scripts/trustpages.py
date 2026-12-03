@@ -277,6 +277,30 @@ PAGES["faq"] = dict(
     main="\n\n".join([FAQ_HEAD, *FAQ_SECTIONS,
                       band("Still have a question?", "Ask us directly.", REPLY, QUOTE)]))
 
+RANGES = ('<a href="/cushion-covers">cushion covers</a> · <a href="/rugs">rugs</a> · <a href="/bags">bags</a> · '
+          '<a href="/throws">throws</a> · <a href="/planters">planters</a> · <a href="/upholstered-furniture">upholstered furniture</a>')
+MEET = '<a class="btn" href="/contact">Arrange a meeting</a>'
+
+PAGES["trade-fairs"] = dict(
+    crumb="Trade fairs",
+    title="Meet Us at IHGF Delhi Fair Spring 2027 | Abhishek Enterprises",
+    description="Abhishek Enterprises at IHGF Delhi Fair Spring 2027, 15 to 19 March, India Expo Centre & Mart, Greater Noida. Stand C 07/14. Arrange a meeting.",
+    main="\n\n".join([
+        head("Trade fairs", "Meet us at IHGF Delhi Fair, Spring 2027.",
+             "We exhibit regularly at IHGF Delhi Fair, the handicrafts and home furnishings fair organised by EPCH in Greater Noida. Find us at stand C 07/14.",
+             ["          " + MEET, WA_GHOST]),
+        section("Fair details", "15 to 19 March 2027.", '        <div class="spec reveal">\n' + spec([
+            ("Fair", "IHGF Delhi Fair (Spring 2027)"),
+            ("Dates", "15 to 19 March 2027"),
+            ("Venue", "India Expo Centre &amp; Mart, Greater Noida, Delhi-NCR"),
+            ("Our stand", "C 07/14"),
+            ("Organiser", 'EPCH, Export Promotion Council for Handicrafts (<a href="https://epch.in/" target="_blank" rel="noopener">epch.in</a>)'),
+        ]) + "\n        </div>", cls="section export-details"),
+        section("Before the fair", "Plan your visit.", f'        <p class="grid-note reveal">Browse our ranges before you visit: {RANGES}.</p>',
+                p="To arrange a time to meet at the stand, send an enquiry or message us on WhatsApp. Tell us which ranges you want to see."),
+        band("IHGF Delhi Fair, Spring 2027", "Arrange a meeting at stand C 07/14.", REPLY, MEET),
+    ]))
+
 
 def build(slug, c):
     url = f"{SITE}/{slug}"
@@ -292,10 +316,10 @@ def build(slug, c):
     s = base
     for pat, rep in [
         (r"<title>[^<]*</title>", f"<title>{c['title'].replace('&', '&amp;')}</title>"),
-        (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{c["description"]}">'),
+        (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{c["description"].replace("&", "&amp;")}">'),
         (r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">'),
         (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{c["title"].replace("&", "&amp;")}">'),
-        (r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{c["description"]}">'),
+        (r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{c["description"].replace("&", "&amp;")}">'),
         (r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">'),
     ]:
         s, n = re.subn(pat, lambda m: rep, s, count=1)

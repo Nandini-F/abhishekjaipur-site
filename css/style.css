@@ -1037,3 +1037,32 @@ fieldset.field legend {
 @media (max-width: 760px) {
   .steps.cols-3 { grid-template-columns: 1fr; }
 }
+
+/* ============ Trade fair banner (task #25) ============ */
+.fair-banner {
+  display: block;
+  background: var(--indigo);
+  color: var(--wool);
+  border-bottom: 1px solid var(--line);
+}
+.fair-banner:hover { background: var(--indigo-deep); color: var(--wool); }
+.fair-banner[hidden] { display: none; }
+.fair-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  font-size: 0.95rem;
+}
+.fair-banner-tag,
+.fair-banner-more {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.fair-banner-tag { border: 1px solid rgba(245, 242, 236, 0.6); padding: 4px 8px; }
+.fair-banner-more { margin-left: auto; }
