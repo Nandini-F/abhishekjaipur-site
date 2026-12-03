@@ -193,7 +193,7 @@ PAGES["how-to-order"] = dict(
             ("Labels and packaging", 'Whether you want <a href="/private-label">your own labels, tags and packaging</a>'),
             ("Delivery", "Destination country and target month"),
         ]) + "\n        </div>", p="The more of these you send, the faster we can quote.", cls="section export-details"),
-        section("Prices and terms", "Quoted for each order.", '        <p class="grid-note reveal">See also: <a href="/manufacturing">How we manufacture</a> · <a href="/quality-compliance">Quality and compliance</a></p>',
+        section("Prices and terms", "Quoted for each order.", '        <p class="grid-note reveal">See also: <a href="/manufacturing">How we manufacture</a> · <a href="/quality-compliance">Quality and compliance</a> · <a href="/faq">FAQ</a></p>',
                 p="We quote prices for each enquiry, and agree payment and shipping terms with you directly."),
         band("Request a quote", "Ready to start?", REPLY, QUOTE),
     ]))
@@ -218,11 +218,77 @@ PAGES["quality-compliance"] = dict(
     ]))
 
 
+FAQ_TOPICS = [
+    ("ordering", "Ordering", [
+        ("How do I place an order?", 'Send us your requirement, approve the samples, and we produce, check, pack and ship your order. The five steps are on <a href="/how-to-order">How to order</a>.'),
+        ("How quickly do you reply to enquiries?", "Within one working day (India time, Monday to Saturday)."),
+        ("What should I include in my enquiry?", "Design codes or your own designs, quantities per design, sizes and colours, whether you want your own labels and packaging, and your destination country and target month."),
+        ("How do you quote prices and terms?", "We quote prices for each enquiry, and agree payment and shipping terms with you directly."),
+        ("Do you have a catalogue?", 'Yes. <a href="assets/AE-Catalogue.pdf">Download the catalogue (PDF)</a> or browse the lookbook pages on <a href="/products#catalogue">Products</a>.'),
+    ]),
+    ("samples-production", "Samples and production", [
+        ("How long do samples take?", "15 to 30 days, depending on the product."),
+        ("How long does production take?", "60 to 90 days after you approve the samples, depending on the product."),
+        ("Where are your products made?", 'At our own 2,257 sq m unit in Sitapura Industrial Area, Jaipur. Design, sampling, production, checking and packing all happen there. See <a href="/manufacturing">Manufacturing</a>.'),
+        ("How much can you produce?", "Our 20 artisans make 1,000+ pieces a month."),
+    ]),
+    ("products", "Products and customisation", [
+        ("What do you make?", 'Handmade <a href="/cushion-covers">cushion covers</a>, <a href="/rugs">rugs and durries</a>, <a href="/bags">bags</a>, <a href="/throws">throws</a>, <a href="/planters">planters</a>, poufs and <a href="/upholstered-furniture">upholstered furniture</a>.'),
+        ("Are your products handmade?", "Yes. Every piece is made by hand by our artisans in Jaipur."),
+        ("Which materials do you use?", "Jute, cotton, wool and recycled materials."),
+        ("Which techniques do you use?", "Weaving, braiding, hand stitching, embroidery, tufting, block printing and upholstery."),
+        ("Can you make our own designs?", "Yes. Send a sketch, a tech pack or a mood board and we develop it into samples. You can also choose from our 1,000+ designs."),
+        ("Can you make custom sizes and colours?", "Yes. We make sizes and colourways to your specification."),
+        ("Can you produce under our label?", 'Yes. We pack orders with your own labels, tags and packaging. See <a href="/private-label">Private label</a>.'),
+    ]),
+    ("quality-packing", "Quality, packing and shipping", [
+        ("How do you check quality?", 'Every order is checked during production, measured against the approved sample, and inspected again before packing. See <a href="/quality-compliance">Quality and compliance</a>.'),
+        ("How are orders packed?", "In poly bags and export cartons with shipping marks, or in your own packaging."),
+        ("Where do you ship from and to?", "We ship from Jaipur to buyers in the USA, Canada, France, Spain, Greece, the Netherlands, Chile, Peru and New Zealand."),
+    ]),
+    ("company", "About us and compliance", [
+        ("Are you a manufacturer or a trader?", "A manufacturer. Founded in Jaipur in 1989, we make every order at our own unit in Sitapura."),
+        ("Are you a Sedex member?", "Yes. We are a Sedex member (ZC418640777)."),
+        ("Which export councils are you a member of?", "EPCH (Export Promotion Council for Handicrafts) and CEPC (Carpet Export Promotion Council)."),
+        ("Do you exhibit at trade fairs?", "Yes. We exhibit regularly at IHGF Delhi Fair."),
+        ("Can we visit your showroom?", 'Yes. Our showroom is in Jaipur. To plan a visit, <a href="/contact">send an enquiry</a> or message us on WhatsApp.'),
+        ("How can we contact you?", 'Use the <a href="/contact">enquiry form</a>, email <a href="mailto:nandinif03@gmail.com">nandinif03@gmail.com</a>, or WhatsApp or call <a href="https://wa.me/919828011301">+91 98280 11301</a>.'),
+    ]),
+]
+
+FAQ_NAV = '        <nav class="cat-nav" aria-label="FAQ topics">\n' + "\n".join(
+    f'          <a href="#{tid}">{name}</a>' for tid, name, _ in FAQ_TOPICS) + "\n        </nav>"
+FAQ_HEAD = (
+    '    <section class="page-head">\n      <div class="wrap">\n'
+    '        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">FAQ</span></nav>\n'
+    '        <h1>Frequently asked questions.</h1>\n'
+    f'        <p>Answers to the questions buyers ask us most. Anything else? {REPLY}</p>\n'
+    f'{FAQ_NAV}\n      </div>\n    </section>')
+FAQ_SECTIONS = [
+    section(f"{len(items)} questions", name, '        <div class="faq-list reveal">\n' + faqs(items) + "\n        </div>",
+            cls="section" + (" export-details" if i % 2 else ""), sid=tid)
+    for i, (tid, name, items) in enumerate(FAQ_TOPICS)]
+
+PAGES["faq"] = dict(
+    crumb="FAQ",
+    title="FAQ: Samples, Lead Times, Private Label | Abhishek Enterprises",
+    description="Answers for buyers: samples in 15 to 30 days, production in 60 to 90 days, private label, custom sizes, quality checks, packing and Sedex membership.",
+    faq_ld=[qa for _, _, items in FAQ_TOPICS for qa in items],
+    main="\n\n".join([FAQ_HEAD, *FAQ_SECTIONS,
+                      band("Still have a question?", "Ask us directly.", REPLY, QUOTE)]))
+
+
 def build(slug, c):
     url = f"{SITE}/{slug}"
-    ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+    crumbs = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
         {"@type": "ListItem", "position": 2, "name": c["crumb"], "item": url}]}
+    if c.get("faq_ld"):
+        ld = {"@context": "https://schema.org", "@graph": [crumbs, {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
+            for q, a in c["faq_ld"]]}]}
+    else:
+        ld = {"@context": "https://schema.org", **crumbs}
     s = base
     for pat, rep in [
         (r"<title>[^<]*</title>", f"<title>{c['title'].replace('&', '&amp;')}</title>"),
