@@ -2,6 +2,9 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-03 · Task #14 · Category pages /cushion-covers (9 designs), /rugs (9) and /bags (5) with "Quote this design" links that pre-fill the contact form; BreadcrumbList + ItemList JSON-LD; Home cards, Products sections and 404 link to them; sitemap now 8 URLs. Open: 70257 size (45x45 vs lumbar), codes/sizes for 8 rugs and the striped tote (PR #13).
+- 2026-12-03 · Task #16 · JSON-LD: Organization + WebSite on Home, BreadcrumbList on Products, About, Contact, Privacy (PR #12).
+- 2026-12-03 · Task #15 · 75 images served as AVIF/WebP at 640/1080/1600 px via <picture> with width/height; fonts self-hosted as WOFF2 (Google Fonts removed). Phone image weight: Home 3.0→1.2 MB, Products 11.8→2.2 MB, About 1.4→0.3 MB (PR #11).
 - 2026-12-02 · Task #8 · "Sedex member" wording (ZC418640777); memberships strip (Sedex, EPCH, CEPC, IHGF Delhi Fair exhibitor) on Home and About (PR #10).
 - 2026-12-02 · Task #7 · New titles, meta descriptions and og tags for Home, Products, About, Contact; removed "Sedex certification" and "leading" (PR #9).
 - 2026-12-02 · Task #5 · Enquiry form sends via Web3Forms (free) to nandinif03@gmail.com; Part 5 fields, inline validation, honeypot, WhatsApp fallback; /thank-you with generate_lead; privacy notice updated (PR #8).
