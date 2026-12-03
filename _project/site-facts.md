@@ -26,6 +26,7 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - Open · Task #6 company mailbox (sales@abhishekjaipur.com with SPF, DKIM, DMARC) deferred; revisit if she wants a domain address.
 
 - 2026-12-02 · Nandini · Products may be described as handmade.
+- 2026-12-03 · Nandini · Legal name of the business: Abhishek Enterprises. IEC and GSTIN stay private: do not put them on the website or in this repo (task #18).
 
 ## Proof and memberships
 
