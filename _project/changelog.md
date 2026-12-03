@@ -2,6 +2,8 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-03 · MOQ removed · The USD 5,000 minimum order no longer appears anywhere: Home meta and export table, Contact facts line, and the three category pages (intro, order table, FAQ, meta). Contact form order-size options kept.
+- 2026-12-03 · Task #18 · Closed with no site change: the footer and /privacy already name Abhishek Enterprises with its Sitapura address; IEC and GSTIN left off at Nandini's request. Privacy notice went live with task #4.
 - 2026-12-03 · Task #14 · Category pages /cushion-covers (9 designs), /rugs (9) and /bags (5) with "Quote this design" links that pre-fill the contact form; BreadcrumbList + ItemList JSON-LD; Home cards, Products sections and 404 link to them; sitemap now 8 URLs. Open: 70257 size (45x45 vs lumbar), codes/sizes for 8 rugs and the striped tote (PR #13).
 - 2026-12-03 · Task #16 · JSON-LD: Organization + WebSite on Home, BreadcrumbList on Products, About, Contact, Privacy (PR #12).
 - 2026-12-03 · Task #15 · 75 images served as AVIF/WebP at 640/1080/1600 px via <picture> with width/height; fonts self-hosted as WOFF2 (Google Fonts removed). Phone image weight: Home 3.0→1.2 MB, Products 11.8→2.2 MB, About 1.4→0.3 MB (PR #11).

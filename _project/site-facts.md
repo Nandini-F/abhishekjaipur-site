@@ -26,6 +26,7 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - Open · Task #6 company mailbox (sales@abhishekjaipur.com with SPF, DKIM, DMARC) deferred; revisit if she wants a domain address.
 
 - 2026-12-02 · Nandini · Products may be described as handmade.
+- 2026-12-03 · Nandini · Legal name of the business: Abhishek Enterprises. IEC and GSTIN stay private: do not put them on the website or in this repo (task #18).
 
 ## Proof and memberships
 
@@ -35,11 +36,13 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 ## Capacity
 
-(none confirmed yet)
+- 2026-12-03 · Nandini · All production happens at the Sitapura unit (weaving, stitching, checking, packing).
+- 2026-12-03 · Nandini · Design archive: 1,000+ designs.
 
 ## Terms
 
-(none confirmed yet)
+- 2026-12-03 · Nandini · Remove the minimum order amount (USD 5,000) from the site altogether. Do not state an MOQ figure anywhere. Mixing ranges: not to be mentioned.
+- From the existing site · Samples 15 to 30 days; production 60 to 90 days, depending on product; private label available.
 
 ## Tech IDs (public identifiers only)
 
