@@ -2,6 +2,7 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-03 · Task #13 · New pages /manufacturing, /private-label, /how-to-order, /quality-compliance (generator scripts/trustpages.py), BreadcrumbList JSON-LD each; footer "Working with us" column on every page; About links to /manufacturing; sitemap now 12 URLs. No MOQ, export terms, AQL or third-party inspection claims.
 - 2026-12-03 · Task #12 · Home: new H1 and hero copy, "Request a quote" as the main button, "Why buyers work with us" replaces the old About text, unit/techniques rows in the export table, "What we manufacture" eyebrow. About: new H1 and intro, story, "How our products are made" with facts table (1989, 2,257 sq m, 20 artisans, 1,000+ pieces a month, 1,000+ designs, techniques, export markets), showroom visit links. Removed "leading", "technologically driven", "world-class". Founder added to Organization JSON-LD. Fixed sideways scroll on phones caused by the home hero photo.
 - 2026-12-03 · MOQ removed · The USD 5,000 minimum order no longer appears anywhere: Home meta and export table, Contact facts line, and the three category pages (intro, order table, FAQ, meta). Contact form order-size options kept.
 - 2026-12-03 · Task #18 · Closed with no site change: the footer and /privacy already name Abhishek Enterprises with its Sitapura address; IEC and GSTIN left off at Nandini's request. Privacy notice went live with task #4.

@@ -43,6 +43,9 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - 2026-12-03 · Nandini · Output: 1,000+ pieces a month.
 - 2026-12-03 · Nandini · Sitapura unit: 2,257 sq m (about 24,300 sq ft).
 - 2026-12-03 · Nandini · Techniques used at Sitapura: weaving, braiding, hand stitching, embroidery, tufting, block printing, upholstery.
+- 2026-12-03 · Nandini · Quality checks: checks during production, measuring against the approved sample, final inspection before packing ("we do everything"). No AQL level or third-party inspection stated.
+- 2026-12-03 · Nandini · Private label: buyers can customise designs (from their brief), colours, sizes, their own labels and tags, and packaging.
+- 2026-12-03 · Nandini · Packing: poly bags, export cartons with shipping marks, or the buyer's own packaging.
 
 ## Terms
 

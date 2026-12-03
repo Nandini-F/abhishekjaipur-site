@@ -521,7 +521,7 @@ dialog.lightbox .lb-close {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.7fr 1fr;
+  grid-template-columns: 1fr 0.6fr 0.8fr 1.15fr;
   gap: 48px;
   padding: 64px 0 48px;
 }
@@ -1029,3 +1029,11 @@ fieldset.field legend {
 .faq summary::after { content: "+"; font-family: var(--font-mono); color: var(--indigo); }
 .faq[open] summary::after { content: "\2212"; }
 .faq p { padding: 0 0 22px; max-width: 70ch; }
+
+/* ============ Trust pages (task #13) ============ */
+.steps.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.spec-value a { border-bottom: 1px solid var(--indigo); }
+
+@media (max-width: 760px) {
+  .steps.cols-3 { grid-template-columns: 1fr; }
+}
