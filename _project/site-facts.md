@@ -34,6 +34,7 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - 2026-12-02 · Nandini · Sedex member, ZC418640777. No SMETA audit given ("I have SEDEX only"); write "Sedex member", never "certified" or "certification".
 - 2026-12-02 · Nandini · Member of EPCH and CEPC (logos supplied, in assets/memberships/).
 - 2026-12-02 · Nandini · Exhibits regularly at IHGF Delhi Fair (logo supplied). Specific editions not given.
+- 2026-12-03 · Nandini · Exhibiting at IHGF Delhi Fair Spring 2027, stand C 07/14. Dates 15–19 March 2027 per EPCH (epch.in); venue India Expo Centre & Mart, Greater Noida. Take the banner down after 19 March 2027.
 
 ## Capacity
 

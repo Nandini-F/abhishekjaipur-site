@@ -31,6 +31,12 @@
     revealed.forEach(function (el) { el.classList.add("in"); });
   }
 
+  /* Hide dated notices (e.g. a trade fair banner) after their end date */
+  document.querySelectorAll("[data-until]").forEach(function (el) {
+    var until = new Date(el.getAttribute("data-until") + "T00:00:00+05:30");
+    if (!isNaN(until) && new Date() >= until) el.hidden = true;
+  });
+
   /* Catalogue lightbox */
   var lightbox = document.getElementById("lightbox");
   if (lightbox) {
