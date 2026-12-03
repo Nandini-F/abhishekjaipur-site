@@ -14,9 +14,8 @@
   <meta property="og:image" content="https://www.abhishekjaipur.com/assets/hero-2200.jpg">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/analytics.js" defer></script>
 </head>
@@ -59,7 +58,7 @@
           </div>
         </div>
         <div class="hero-photo">
-          <img src="assets/hero-2200.jpg" srcset="assets/hero-1200.jpg 1200w, assets/hero-2200.jpg 2200w" sizes="(max-width: 980px) 100vw, 50vw" alt="Armchair upholstered in black and white kilim fabric, styled with a handwoven rug, cushion and pouf" fetchpriority="high">
+          <picture><source type="image/avif" srcset="assets/img/kilim-upholstered-armchair-rug-pouf-640.avif 640w, assets/img/kilim-upholstered-armchair-rug-pouf-1080.avif 1080w, assets/img/kilim-upholstered-armchair-rug-pouf-1600.avif 1600w" sizes="(max-width: 980px) 100vw, 50vw"><source type="image/webp" srcset="assets/img/kilim-upholstered-armchair-rug-pouf-640.webp 640w, assets/img/kilim-upholstered-armchair-rug-pouf-1080.webp 1080w, assets/img/kilim-upholstered-armchair-rug-pouf-1600.webp 1600w" sizes="(max-width: 980px) 100vw, 50vw"><img src="assets/img/kilim-upholstered-armchair-rug-pouf-1080.jpg" width="1600" height="954" alt="Armchair upholstered in black and white kilim fabric, styled with a handwoven rug, cushion and pouf" fetchpriority="high"></picture>
         </div>
       </div>
     </section>
@@ -108,7 +107,7 @@
           <a class="about-more" href="/about">More about us</a>
         </div>
         <div class="reveal">
-          <img class="framed" src="assets/products/upholstered-furniture.jpg" alt="Storage trunks upholstered in printed kilim fabric" loading="lazy">
+          <picture><source type="image/avif" srcset="assets/img/storage-trunks-upholstered-printed-kilim-640.avif 640w, assets/img/storage-trunks-upholstered-printed-kilim-1080.avif 1080w" sizes="(max-width: 980px) 100vw, 560px"><source type="image/webp" srcset="assets/img/storage-trunks-upholstered-printed-kilim-640.webp 640w, assets/img/storage-trunks-upholstered-printed-kilim-1080.webp 1080w" sizes="(max-width: 980px) 100vw, 560px"><img class="framed" src="assets/img/storage-trunks-upholstered-printed-kilim-1080.jpg" width="1080" height="689" alt="Storage trunks upholstered in printed kilim fabric" loading="lazy"></picture>
         </div>
       </div>
     </section>
@@ -156,39 +155,39 @@
         </div>
         <div class="cat-grid cols-3">
           <a class="cat-card reveal" href="/products#cushion-covers">
-            <figure><img src="assets/products/cushion-covers.jpg" alt="Stack of handwoven and tufted cushion covers" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/stack-handwoven-tufted-cushion-covers-640.avif 640w, assets/img/stack-handwoven-tufted-cushion-covers-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/stack-handwoven-tufted-cushion-covers-640.webp 640w, assets/img/stack-handwoven-tufted-cushion-covers-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/stack-handwoven-tufted-cushion-covers-1080.jpg" width="1080" height="810" alt="Stack of handwoven and tufted cushion covers" loading="lazy"></picture></figure>
             <figcaption>Cushion Covers</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#rugs-and-durries">
-            <figure><img src="assets/products/rugs-and-durries.jpg" alt="Folded printed and woven rugs and durries" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/folded-printed-woven-rugs-durries-640.avif 640w, assets/img/folded-printed-woven-rugs-durries-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/folded-printed-woven-rugs-durries-640.webp 640w, assets/img/folded-printed-woven-rugs-durries-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/folded-printed-woven-rugs-durries-1080.jpg" width="1080" height="809" alt="Folded printed and woven rugs and durries" loading="lazy"></picture></figure>
             <figcaption>Rugs &amp; Durries</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#poufs">
-            <figure><img src="assets/products/poufs.jpg" alt="Stacked woven poufs in natural tones" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/stacked-woven-poufs-natural-tones-640.avif 640w, assets/img/stacked-woven-poufs-natural-tones-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/stacked-woven-poufs-natural-tones-640.webp 640w, assets/img/stacked-woven-poufs-natural-tones-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/stacked-woven-poufs-natural-tones-1080.jpg" width="1080" height="810" alt="Stacked woven poufs in natural tones" loading="lazy"></picture></figure>
             <figcaption>Poufs</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#upholstered-furniture">
-            <figure><img src="assets/products/upholstered-furniture.jpg" alt="Upholstered storage trunks in printed fabric" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/storage-trunks-upholstered-printed-kilim-640.avif 640w, assets/img/storage-trunks-upholstered-printed-kilim-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/storage-trunks-upholstered-printed-kilim-640.webp 640w, assets/img/storage-trunks-upholstered-printed-kilim-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/storage-trunks-upholstered-printed-kilim-1080.jpg" width="1080" height="689" alt="Upholstered storage trunks in printed fabric" loading="lazy"></picture></figure>
             <figcaption>Upholstered Furniture</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#bags">
-            <figure><img src="assets/products/bags.jpg" alt="Jute bags on a braided round mat" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/jute-bags-braided-round-mat-640.avif 640w, assets/img/jute-bags-braided-round-mat-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/jute-bags-braided-round-mat-640.webp 640w, assets/img/jute-bags-braided-round-mat-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/jute-bags-braided-round-mat-1080.jpg" width="1080" height="809" alt="Jute bags on a braided round mat" loading="lazy"></picture></figure>
             <figcaption>Bags</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#planters">
-            <figure><img src="assets/products/planters.jpg" alt="Set of three woven jute planters on a wooden table" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/set-three-woven-jute-planters-640.avif 640w, assets/img/set-three-woven-jute-planters-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/set-three-woven-jute-planters-640.webp 640w, assets/img/set-three-woven-jute-planters-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/set-three-woven-jute-planters-1080.jpg" width="1080" height="546" alt="Set of three woven jute planters on a wooden table" loading="lazy"></picture></figure>
             <figcaption>Planters</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#decorative-furniture">
-            <figure><img src="assets/products/decorative-furniture.jpg" alt="Decorative hangings with embroidered motifs and bells" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/decorative-hangings-embroidered-motifs-bells-320.avif 320w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/decorative-hangings-embroidered-motifs-bells-320.webp 320w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/decorative-hangings-embroidered-motifs-bells-320.jpg" width="320" height="500" alt="Decorative hangings with embroidered motifs and bells" loading="lazy"></picture></figure>
             <figcaption>Decorative Furniture</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#throws">
-            <figure><img src="assets/products/throws.jpg" alt="Throws in woven patterns hanging in a row" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/throws-woven-patterns-hanging-row-640.avif 640w, assets/img/throws-woven-patterns-hanging-row-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/throws-woven-patterns-hanging-row-640.webp 640w, assets/img/throws-woven-patterns-hanging-row-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/throws-woven-patterns-hanging-row-1080.jpg" width="1080" height="1175" alt="Throws in woven patterns hanging in a row" loading="lazy"></picture></figure>
             <figcaption>Throws</figcaption>
           </a>
           <a class="cat-card reveal" href="/products#scarves-and-sarongs">
-            <figure><img src="assets/products/scarves-and-sarongs.jpg" alt="Folded block-printed scarves in many colours" loading="lazy"></figure>
+            <figure><picture><source type="image/avif" srcset="assets/img/folded-block-printed-scarves-many-640.avif 640w, assets/img/folded-block-printed-scarves-many-1080.avif 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><source type="image/webp" srcset="assets/img/folded-block-printed-scarves-many-640.webp 640w, assets/img/folded-block-printed-scarves-many-1080.webp 1080w" sizes="(max-width: 460px) 100vw, (max-width: 980px) 50vw, 380px"><img src="assets/img/folded-block-printed-scarves-many-1080.jpg" width="1080" height="810" alt="Folded block-printed scarves in many colours" loading="lazy"></picture></figure>
             <figcaption>Scarves &amp; Sarongs</figcaption>
           </a>
         </div>
@@ -207,9 +206,9 @@
           </div>
         </div>
         <div class="catalogue-thumbs reveal">
-          <a href="/products#catalogue"><img src="assets/magazine/page-01.jpg" alt="AE lookbook cover" loading="lazy"></a>
-          <a href="/products#catalogue"><img src="assets/magazine/page-02.jpg" alt="AE lookbook, cushions page" loading="lazy"></a>
-          <a href="/products#catalogue"><img src="assets/magazine/page-04.jpg" alt="AE lookbook, rugs page" loading="lazy"></a>
+          <a href="/products#catalogue"><picture><source type="image/avif" srcset="assets/img/ae-lookbook-page-01-640.avif 640w" sizes="(max-width: 980px) 33vw, 180px"><source type="image/webp" srcset="assets/img/ae-lookbook-page-01-640.webp 640w" sizes="(max-width: 980px) 33vw, 180px"><img src="assets/img/ae-lookbook-page-01-640.jpg" width="640" height="905" alt="AE lookbook cover" loading="lazy"></picture></a>
+          <a href="/products#catalogue"><picture><source type="image/avif" srcset="assets/img/ae-lookbook-page-02-640.avif 640w" sizes="(max-width: 980px) 33vw, 180px"><source type="image/webp" srcset="assets/img/ae-lookbook-page-02-640.webp 640w" sizes="(max-width: 980px) 33vw, 180px"><img src="assets/img/ae-lookbook-page-02-640.jpg" width="640" height="905" alt="AE lookbook, cushions page" loading="lazy"></picture></a>
+          <a href="/products#catalogue"><picture><source type="image/avif" srcset="assets/img/ae-lookbook-page-04-640.avif 640w" sizes="(max-width: 980px) 33vw, 180px"><source type="image/webp" srcset="assets/img/ae-lookbook-page-04-640.webp 640w" sizes="(max-width: 980px) 33vw, 180px"><img src="assets/img/ae-lookbook-page-04-640.jpg" width="640" height="905" alt="AE lookbook, rugs page" loading="lazy"></picture></a>
         </div>
       </div>
     </section>
