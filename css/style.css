@@ -589,8 +589,8 @@ dialog.lightbox .lb-close {
 
 /* ============ Responsive ============ */
 @media (max-width: 980px) {
-  .hero-grid { grid-template-columns: 1fr; min-height: 0; }
-  .hero-photo { order: -1; min-height: 320px; aspect-ratio: 16 / 10; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero-photo { order: -1; width: 100%; min-height: 320px; aspect-ratio: 16 / 10; }
   .hero-copy { padding: 52px 24px; }
   .cat-grid { grid-template-columns: repeat(2, 1fr); }
   .about-grid, .catalogue-grid, .contact-grid, .contact-band-grid { grid-template-columns: 1fr; gap: 40px; }
