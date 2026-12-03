@@ -119,12 +119,12 @@ PAGES["manufacturing"] = dict(
             ("Established", "1989"),
         ]) + "\n        </div>", cls="section export-details"),
         section("Techniques", "Made by hand.", '        <div class="spec reveal">\n' + spec([
-            ("Weaving", 'Kilim and flatweave <a href="/rugs">rugs</a>, <a href="/cushion-covers">cushion covers</a> and throws'),
+            ("Weaving", 'Kilim and flatweave <a href="/rugs">rugs</a>, <a href="/cushion-covers">cushion covers</a> and <a href="/throws">throws</a>'),
             ("Braiding", 'Braided jute <a href="/rugs">rugs</a>'),
             ("Hand stitching and embroidery", 'Embroidered <a href="/cushion-covers">cushion covers</a> and <a href="/bags">bags</a>'),
             ("Tufting", 'Tufted <a href="/cushion-covers">cushion covers</a>'),
             ("Block printing", 'Block-printed <a href="/bags">bags</a> and scarves'),
-            ("Upholstery", "Kilim-upholstered armchairs and storage trunks"),
+            ("Upholstery", 'Kilim-upholstered <a href="/upholstered-furniture">armchairs and storage trunks</a>'),
         ]) + "\n        </div>", p="All of these are done by our artisans at Sitapura."),
         section("How an order is made", "From design to dispatch.", steps([
             ("Design", "Choose from 1,000+ designs in our archive, or send your own brief."),
@@ -152,7 +152,7 @@ PAGES["private-label"] = dict(
             ("Sizes", "Sizes to your specification"),
             ("Labels and tags", "Your own labels and tags"),
             ("Packaging", "Your own packaging, or poly bags and export cartons with your shipping marks"),
-            ("Products", '<a href="/cushion-covers">Cushion covers</a> · <a href="/rugs">rugs and durries</a> · <a href="/bags">bags</a> · throws · poufs · planters · upholstered furniture'),
+            ("Products", '<a href="/cushion-covers">Cushion covers</a> · <a href="/rugs">rugs and durries</a> · <a href="/bags">bags</a> · <a href="/throws">throws</a> · poufs · <a href="/planters">planters</a> · <a href="/upholstered-furniture">upholstered furniture</a>'),
         ]) + "\n        </div>", cls="section export-details"),
         section("How it works", "From brief to shipment.", steps([
             ("Brief", "Send designs, sizes, colours and quantities. We reply within one working day."),

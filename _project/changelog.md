@@ -2,6 +2,7 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-03 · Task #19 (part 1) · Category pages /throws (9 designs), /planters (7, with codes and 5 sizes) and /upholstered-furniture (3) from the products already on the site; Home cards, Products sections, 404 and the Manufacturing and Private label pages link to them; sitemap now 15 URLs.
 - 2026-12-03 · Task #13 · New pages /manufacturing, /private-label, /how-to-order, /quality-compliance (generator scripts/trustpages.py), BreadcrumbList JSON-LD each; footer "Working with us" column on every page; About links to /manufacturing; sitemap now 12 URLs. No MOQ, export terms, AQL or third-party inspection claims.
 - 2026-12-03 · Task #12 · Home: new H1 and hero copy, "Request a quote" as the main button, "Why buyers work with us" replaces the old About text, unit/techniques rows in the export table, "What we manufacture" eyebrow. About: new H1 and intro, story, "How our products are made" with facts table (1989, 2,257 sq m, 20 artisans, 1,000+ pieces a month, 1,000+ designs, techniques, export markets), showroom visit links. Removed "leading", "technologically driven", "world-class". Founder added to Organization JSON-LD. Fixed sideways scroll on phones caused by the home hero photo.
 - 2026-12-03 · MOQ removed · The USD 5,000 minimum order no longer appears anywhere: Home meta and export table, Contact facts line, and the three category pages (intro, order table, FAQ, meta). Contact form order-size options kept.
