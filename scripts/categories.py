@@ -41,6 +41,7 @@ def card(c, p):
 def page(slug, c):
     url = f"{SITE}/{slug}"
     quote = "/contact?" + q({"range": c["range"]})
+    pricelist = "/contact?" + q({"request": "price-list", "range": c["range"]})
     cards = "\n".join(card(c, p) for p in c["products"])
     specs = c["specs"] + shared["specs"]
     spec_rows = "\n".join(
@@ -81,7 +82,7 @@ def page(slug, c):
         <div class="gallery-grid">
 {cards}
         </div>
-        <p class="grid-note reveal">{esc(c["grid_note"])} <a href="/products#catalogue">See the catalogue</a> or <a href="{esc(quote)}">ask for the full range</a>.</p>
+        <p class="grid-note reveal">{esc(c["grid_note"])} <a href="/products#catalogue">See the catalogue</a>, <a href="{esc(quote)}">ask for the full range</a> or <a href="{esc(pricelist)}">request the price list</a>.</p>
       </div>
     </section>
 

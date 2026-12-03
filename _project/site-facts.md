@@ -51,6 +51,7 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 ## Terms
 
 - 2026-12-03 · Nandini · Export terms (payment terms, Incoterms, port, sample charges) stay off the site; discussed directly with buyers.
+- 2026-12-03 · Nandini · A price list exists and is sent on request: buyers use "Request the price list" (contact form, Request type = Price list request); Nandini checks the buyer and emails the list herself. Prices never go on the website.
 - 2026-12-03 · Nandini · Remove the minimum order amount (USD 5,000) from the site altogether. Do not state an MOQ figure anywhere. Mixing ranges: not to be mentioned.
 - From the existing site · Samples 15 to 30 days; production 60 to 90 days, depending on product; private label available.
 
