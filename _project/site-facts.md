@@ -26,6 +26,7 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 - Open · Task #6 company mailbox (sales@abhishekjaipur.com with SPF, DKIM, DMARC) deferred; revisit if she wants a domain address.
 
 - 2026-12-02 · Nandini · Products may be described as handmade.
+- 2026-12-03 · Nandini · Team section on About: founder only (Jugal Kishore Fatehpuriya). Other names later, after the shoot.
 - 2026-12-03 · Nandini · Legal name of the business: Abhishek Enterprises. IEC and GSTIN stay private: do not put them on the website or in this repo (task #18).
 
 ## Proof and memberships
@@ -38,9 +39,14 @@ Never put passwords, private API keys or tokens in this file. This repo is publi
 
 - 2026-12-03 · Nandini · All production happens at the Sitapura unit (weaving, stitching, checking, packing).
 - 2026-12-03 · Nandini · Design archive: 1,000+ designs.
+- 2026-12-03 · Nandini · 20 artisans at Sitapura.
+- 2026-12-03 · Nandini · Output: 1,000+ pieces a month.
+- 2026-12-03 · Nandini · Sitapura unit: 2,257 sq m (about 24,300 sq ft).
+- 2026-12-03 · Nandini · Techniques used at Sitapura: weaving, braiding, hand stitching, embroidery, tufting, block printing, upholstery.
 
 ## Terms
 
+- 2026-12-03 · Nandini · Export terms (payment terms, Incoterms, port, sample charges) stay off the site; discussed directly with buyers.
 - 2026-12-03 · Nandini · Remove the minimum order amount (USD 5,000) from the site altogether. Do not state an MOQ figure anywhere. Mixing ranges: not to be mentioned.
 - From the existing site · Samples 15 to 30 days; production 60 to 90 days, depending on product; private label available.
 
