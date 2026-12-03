@@ -2,6 +2,7 @@
 
 One line per shipped change, newest first.
 
+- 2026-12-03 · Task #23 + Products tidy-up · "Request the price list" (/contact?request=price-list) on Products, the lookbook, Home catalogue band, every category page, FAQ and How to order; the contact form shows a note, pre-fills the message, sends "Request type" and a "Price list request:" subject, and tags generate_lead with request_type. Products page: new eyebrow and intro (no "Top of the line" or "world-class"), quote and price list buttons, quote links for poufs, decorative furniture and scarves. FAQ now 26 questions.
 - 2026-12-03 · Task #25 · /trade-fairs page for IHGF Delhi Fair Spring 2027 (15–19 March 2027, India Expo Centre & Mart, Greater Noida, stand C 07/14; dates per EPCH). Home banner linking to it hides itself from 20 March 2027 (data-until in js/main.js). "Trade fairs" in every footer; About links to it. Sitemap now 17 URLs. After the fair: update /trade-fairs for the next edition.
 - 2026-12-03 · Task #21 (first version) · /faq with 25 questions in five topics from confirmed facts only, FAQPage + BreadcrumbList JSON-LD; FAQ link in every footer and on /how-to-order; sitemap now 16 URLs. To grow with real buyer questions.
 - 2026-12-03 · Task #19 (part 1) · Category pages /throws (9 designs), /planters (7, with codes and 5 sizes) and /upholstered-furniture (3) from the products already on the site; Home cards, Products sections, 404 and the Manufacturing and Private label pages link to them; sitemap now 15 URLs.

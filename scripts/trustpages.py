@@ -194,7 +194,7 @@ PAGES["how-to-order"] = dict(
             ("Delivery", "Destination country and target month"),
         ]) + "\n        </div>", p="The more of these you send, the faster we can quote.", cls="section export-details"),
         section("Prices and terms", "Quoted for each order.", '        <p class="grid-note reveal">See also: <a href="/manufacturing">How we manufacture</a> · <a href="/quality-compliance">Quality and compliance</a> · <a href="/faq">FAQ</a></p>',
-                p="We quote prices for each enquiry, and agree payment and shipping terms with you directly."),
+                p='We quote prices for each enquiry, and agree payment and shipping terms with you directly. You can also <a href="/contact?request=price-list">request our price list</a>.'),
         band("Request a quote", "Ready to start?", REPLY, QUOTE),
     ]))
 
@@ -224,6 +224,7 @@ FAQ_TOPICS = [
         ("How quickly do you reply to enquiries?", "Within one working day (India time, Monday to Saturday)."),
         ("What should I include in my enquiry?", "Design codes or your own designs, quantities per design, sizes and colours, whether you want your own labels and packaging, and your destination country and target month."),
         ("How do you quote prices and terms?", "We quote prices for each enquiry, and agree payment and shipping terms with you directly."),
+        ("Can I get your price list?", 'Yes. <a href="/contact?request=price-list">Request the price list</a> with your company details and we reply by email within one working day.'),
         ("Do you have a catalogue?", 'Yes. <a href="assets/AE-Catalogue.pdf">Download the catalogue (PDF)</a> or browse the lookbook pages on <a href="/products#catalogue">Products</a>.'),
     ]),
     ("samples-production", "Samples and production", [
